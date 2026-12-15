@@ -102,6 +102,22 @@ A kép valódi böngészős felvétel, az analitikai sütik elutasítása után 
 
 Az [impresszum](https://www.kegyencjarat.hu/impresszum) Marosi Balázst nevezi meg üzemeltetőként és felelős szerkesztőként, kapcsolati címe hello@kegyencjarat.hu. A [csapatoldal](https://www.kegyencjarat.hu/csapat) a technikai megvalósítást Claude AI-asszisztenshez köti, partneri adatbázisként a K-Monitort jelöli. Nyilvános repository és szoftverlicenc nem volt igazolható. Az [adat-hozzáférési tájékoztató](https://www.kegyencjarat.hu/adatok) szerint a CSV e-mailben kérhető, a közvetlen letöltés és az API fejlesztés alatt áll; az adatok újrafelhasználását külön feltételek szabályozzák.
 
+### 2026. december 15-i képernyőképek
+
+| Helyi fájl a `dist/assets/screenshots/` alatt | Megnyitott forrás |
+| --- | --- |
+| `holakotro.jpg` | https://holakotro.hu/ |
+| `budapest-buildings.jpg` | https://budapestbuildings.com/ |
+| `ogykarzat.jpg` | https://ogykarzat.hu/ |
+
+A böngészőben készült felvételek a Hókotróinfó országos térképét, a Budapest Buildings építési korszakok szerint színezett 3D-s városképét és a karzat interaktív parlamenti ülésrendjét mutatják. A járművek helyzete és az ülésrend a felvétel időpontját tükrözi.
+
+A Hókotróinfó a [Magyar Közút](https://kozut.hu/ugyfelszolgalat/) és az [MKIF](https://mkif.hu/teli-elharitas-2026/) munkagépeit jelöli. A térképen a MÁV Szolgáltató Központ Zrt. neve szerepel a szerzői jogi jelzés mellett. A szolgáltatáshoz nyilvános forráskódot és szoftverlicencet nem sikerült azonosítani.
+
+A Budapest Buildings névjegye szerint Cselovszki Attila készítette a térképet. Az épületek többségénél az építés ideje becslés. A [budapest-by-building](https://github.com/CseloAtti/budapest-by-building) kódjára [MIT-licenc](https://github.com/CseloAtti/budapest-by-building/blob/main/LICENSE) vonatkozik. A térképi adatok és a képek saját licenceiket követik.
+
+A [karzat impresszuma](https://ogykarzat.hu/sajto/index.html) Bognár Attilát nevezi meg készítőként. A [karzat kódja](https://github.com/abognar-git/karzat/blob/main/LICENSE) MIT-licencű, a származtatott adatok CC BY 4.0 alatt érhetők el. Az eredeti parlamenti adatokra ez a licenc nem terjed ki.
+
 ## Repositoryk és licencek a mintaadatokban
 
 Ellenőrzés: 2026. október 12. A licenc a hivatkozott repositoryra vonatkozik.

@@ -118,6 +118,16 @@ A Budapest Buildings névjegye szerint Cselovszki Attila készítette a térkép
 
 A [karzat impresszuma](https://ogykarzat.hu/sajto/index.html) Bognár Attilát nevezi meg készítőként. A [karzat kódja](https://github.com/abognar-git/karzat/blob/main/LICENSE) MIT-licencű, a származtatott adatok CC BY 4.0 alatt érhetők el. Az eredeti parlamenti adatokra ez a licenc nem terjed ki.
 
+### 2026. december 27-i képernyőkép
+
+| Helyi fájl a `dist/assets/screenshots/` alatt | Megnyitott forrás |
+| --- | --- |
+| `annyi.jpg` | https://annyi.hu/ |
+
+A böngészőben készült felvétel a [Mennyi az annyi?!](https://annyi.hu/) nyitóoldalát mutatja. [Kiss Dániel](https://danielkiss.hu/) egy tízezer forintos bankjegyen szemlélteti a 2025-ös magyar költségvetést. A [játékban](https://annyi.hu/#jatek) a látogató maga oszthatja el a keretet.
+
+Az oldal módszertana szerint az összegek a [Nemzetgazdasági Minisztérium előzetes mérlegéből](https://kormany.hu/dokumentumtar/korabbi-aht-jelentesek) származnak. A nyugdíjak és a kamatok kivételével a kiadások bontása a 2025-ös terv arányait követi. A [K-Monitor adataira](https://koltsegvetes.k-monitor.hu/ev/) és az azokból számolt csoportösszegekre [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.hu) vonatkozik. Nyilvános forráskódot és szoftverlicencet nem sikerült azonosítani.
+
 ## Repositoryk és licencek a mintaadatokban
 
 Ellenőrzés: 2026. október 12. A licenc a hivatkozott repositoryra vonatkozik.

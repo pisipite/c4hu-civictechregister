@@ -128,6 +128,16 @@ A böngészőben készült felvétel a [Mennyi az annyi?!](https://annyi.hu/) ny
 
 Az oldal módszertana szerint az összegek a [Nemzetgazdasági Minisztérium előzetes mérlegéből](https://kormany.hu/dokumentumtar/korabbi-aht-jelentesek) származnak. A nyugdíjak és a kamatok kivételével a kiadások bontása a 2025-ös terv arányait követi. A [K-Monitor adataira](https://koltsegvetes.k-monitor.hu/ev/) és az azokból számolt csoportösszegekre [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.hu) vonatkozik. Nyilvános forráskódot és szoftverlicencet nem sikerült azonosítani.
 
+### 2026. december 29-i képernyőkép
+
+| Helyi fájl a `dist/assets/screenshots/` alatt | Megnyitott forrás |
+| --- | --- |
+| `budapest-plus.jpg` | https://budapest.plus/ |
+
+A böngészőben készült felvétel a [budapest+](https://budapest.plus/) belvárosi hőtérképét és az ajánlott gyalogos útvonalakat mutatja. A felvételhez az esti nézetet (20 óra) választottuk. A térkép az [OpenStreetMap közreműködőit](https://www.openstreetmap.org/copyright) és a [CARTO-t](https://carto.com/about-carto/) jelöli meg forrásként.
+
+Az [impresszum](https://budapest.plus/contact) Vörös Mártont nevezi meg fejlesztőként és üzemeltetőként. A budapest+ a MediaScan csoport része. A [gyakori kérdések](https://budapest.plus/faq) szerint a térkép rendőrségi és BKK-adatokat, valamint közösségi jelzéseket használ. A kockázati értékek tájékoztató jellegűek. Nyilvános forráskódot és szoftverlicencet nem sikerült azonosítani.
+
 ## Repositoryk és licencek a mintaadatokban
 
 Ellenőrzés: 2026. október 12. A licenc a hivatkozott repositoryra vonatkozik.
